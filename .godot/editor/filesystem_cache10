@@ -1,0 +1,15 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796572792
+main.tscn::PackedScene::-1::1786450408::0::1::::<><><>0<>0<><>::res://scripts/main.gd<>res://scripts/player.gd
+README.md::TextFile::-1::1786450408::0::1::::<><><>0<>0<><>::
+::res://assets/::1786450409
+::res://assets/textures/::1786450482
+concrete_dirty.png::CompressedTexture2D::5474192314581587922::1786450409::1786450482::1::::<><><>0<>0<>a3e80a3d3e784209f955adf3a478c639<>res://.godot/imported/concrete_dirty.png-a56f0595ad06a7757e1430e9447cd8e5.ctex::
+floor_dirty.png::CompressedTexture2D::4397578642034748050::1786450409::1786450482::1::::<><><>0<>0<>b258aae990ba10a4c4e3f6919a5a569b<>res://.godot/imported/floor_dirty.png-0cb276665eaa64ea82559efefbada05f.ctex::
+hazard_stripes.png::CompressedTexture2D::7319848175413529575::1786450409::1786450482::1::::<><><>0<>0<>55ba746c609578e62e9921dd9073e362<>res://.godot/imported/hazard_stripes.png-5bc192142d66ebbad87ce4eb316e30a3.ctex::
+old_grime.png::CompressedTexture2D::6380668800933249562::1786450409::1786450482::1::::<><><>0<>0<>8d4962932ac6e8b5d87ea2ffd7824158<>res://.godot/imported/old_grime.png-49e84a5cc33f427019219eeb562e3dc6.ctex::
+painted_metal.png::CompressedTexture2D::7266296444239254512::1786450409::1786450482::1::::<><><>0<>0<>5e15bd064608183b1ffc69941dcc7ba3<>res://.godot/imported/painted_metal.png-baf6d5ec3421d29abeca3933209f43af.ctex::
+rust.png::CompressedTexture2D::2349575597993476540::1786450409::1786450482::1::::<><><>0<>0<>47732c9b51175ea7eec8e8aa5881589d<>res://.godot/imported/rust.png-d620da645b1133c404099b5dd8626db0.ctex::
+::res://scripts/::1786450482
+main.gd::GDScript::5482460800766328250::1786450409::0::1::::<>Node3D<><>0<>0<><>::
+player.gd::GDScript::4799847563920203784::1786450409::0::1::::<>CharacterBody3D<><>0<>0<><>::
